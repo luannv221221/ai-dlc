@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "51efdd6be4778611",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b8b86f23f6db781",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ceb6906253f4a12b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Meeting Template..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Meeting Template."
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "115a4a66f5cd3896",
+    "type": "split",
+    "children": [
+      {
+        "id": "edb030a17509ae99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c41d67e129d1d44c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8025a0462e97a494",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "df2d058a8af816f5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a2706322b3e070d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "d5649d145816ce35",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8cc4b810dce5743f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Project/FB-Ads/Brainstorming.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Brainstorming"
+            }
+          },
+          {
+            "id": "cda7382587139392",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Project/FB-Ads/Brainstorming.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Brainstorming"
+            }
+          },
+          {
+            "id": "ffe54ea97245504d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "83a6c51788d2ec73",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4c254422bdf48c40",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Project/FB-Ads/Brainstorming.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Brainstorming"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ceb6906253f4a12b",
+  "lastOpenFiles": [
+    "Project/FB-Ads/Brainstorming.canvas",
+    "Untitled 1.canvas",
+    "2026-05-11.md",
+    "Untitled.canvas",
+    "Templates/Meeting Template..md",
+    "Welcome.md",
+    "Project",
+    "Templates",
+    "Resources",
+    "Areas",
+    "Untitled.base",
+    "Project/FB-Ads/Untitled",
+    "Untitled.md",
+    "Project/FB-Ads"
+  ]
+}
